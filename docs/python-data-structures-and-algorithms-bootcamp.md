@@ -1,4 +1,6 @@
-# [The Complete Data Structures and Algorithms Course in Python](https://www.udemy.com/course/data-structures-and-algorithms-bootcamp-in-python/)
+# The Complete Data Structures and Algorithms Course in Python
+
+[The Complete Data Structures and Algorithms Course in Python](https://www.udemy.com/course/data-structures-and-algorithms-bootcamp-in-python/)
 
 - [x] Introduction
 - [ ] Big O Notation
@@ -26,15 +28,18 @@
 - [ ] Recursion
 - [ ] Cracking Recursion Interview Questions
 - [ ] Bonus CHALLENGING Recursion Problems
-- [ ] Tree / Binary Tree
+
+<!-- - [ ] Tree / Binary Tree
 - [ ] Binary Search Tree
 - [ ] AVL Tree
 - [ ] Binary Heap
 - [ ] Trie
-- [ ] Hashing
-- [ ] Sort Algorithms
-- [ ] Searching Algorithms
-- [ ] Graph Algorithms
+- [ ] Hashing -->
+
+<!-- - [ ] Sort Algorithms
+- [ ] Searching Algorithms -->
+
+<!-- - [ ] Graph Algorithms
 - [ ] Graph Traversal - Breadth First Search and Depth First Search
 - [ ] Topological Sort Algorithm
 - [ ] Single Source Shortest Path
@@ -44,12 +49,12 @@
 - [ ] Graph Algorithms - Floyd Warshall Algorithm
 - [ ] Minimum Spanning Tree (Disjoint Set)
 - [ ] Graph Algorithms - Kruskal and Prim's Algorithms
-- [ ] Cracking Trees and Graphs Top Interview Questions (Apple, Amazon, Facebook)
-- [ ] Greedy Algorithms
+- [ ] Cracking Trees and Graphs Top Interview Questions (Apple, Amazon, Facebook) -->
+
+<!-- - [ ] Greedy Algorithms
 - [ ] Divide and Conquer Algorithms
 - [ ] Dynamic Programming
 - [ ] CHALLENGING Dynamic Programming Problems
 - [ ] A Recipe for Problem Solving
 - [ ] Backtracking
-- [ ] The Wild West
-- [ ] My Other Courses
+- [ ] The Wild West -->

@@ -4,15 +4,14 @@ export default function in_order_search(head: BinaryNode<number>): number[] {
     return traverse(head, []);
 }
 
-const traverse = (node: null | BinaryNode<number>, visitArr: number[]) => {
-    // Base case
-    if (node === null) return visitArr;
+const traverse = (node: null | BinaryNode<number>, path: number[]) => {
+    // Base Case
+    if (node === null) return path;
 
-    // Ordering: IN ORDER
-    traverse(node?.left, visitArr);
-    visitArr.push(node.value);
-    traverse(node?.right, visitArr);
+    // Ordering: In ORDER
+    traverse(node?.left, path);
+    path.push(node.value);
+    traverse(node?.right, path);
 
-    // return
-    return visitArr;
+    return path;
 };

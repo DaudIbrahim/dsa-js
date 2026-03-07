@@ -2,28 +2,25 @@ export default function compare(
     a: BinaryNode<number> | null,
     b: BinaryNode<number> | null,
 ): boolean {
-    // CompareBinaryTrees
     return traverseAndCompare(a, b);
 }
 
 const traverseAndCompare = (
-    a: BinaryNode<number> | null,
-    b: BinaryNode<number> | null,
+    nodeA: null | BinaryNode<number>,
+    nodeB: null | BinaryNode<number>,
 ): boolean => {
     // Both are null
-    if (a === null && b === null) return true;
+    if (nodeA === null && nodeB === null) return true;
 
-    // both are node
-    if (a !== null && b !== null && a?.value !== b?.value) return false;
+    // Either of them are null
+    if (nodeA === null || nodeB === null) return false;
 
-    // either of them are null
-    if (a === null) return false;
-    if (b === null) return false;
+    // Compare value
+    if (nodeA.value !== nodeB.value) return false;
 
-    // traverseAndCompare
-    if (traverseAndCompare(a?.left, b?.left)) {
-        return traverseAndCompare(a?.right, b?.right);
-    } else {
-        return false;
-    }
+    // // Depth First Traversal
+    return (
+        traverseAndCompare(nodeA.left, nodeB.left) &&
+        traverseAndCompare(nodeA.right, nodeB.right)
+    );
 };

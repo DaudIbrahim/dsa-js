@@ -4,15 +4,14 @@ export default function pre_order_search(head: BinaryNode<number>): number[] {
     return traverse(head, []);
 }
 
-const traverse = (node: null | BinaryNode<number>, visitArr: number[]) => {
-    // Base case
-    if (node === null) return visitArr;
+const traverse = (node: null | BinaryNode<number>, path: number[]) => {
+    // Base Case
+    if (node === null) return path;
 
     // Ordering: PRE ORDER
-    visitArr.push(node.value);
-    traverse(node?.left, visitArr);
-    traverse(node?.right, visitArr);
+    path.push(node.value);
+    traverse(node?.left, path);
+    traverse(node?.right, path);
 
-    // return
-    return visitArr;
+    return path;
 };
